@@ -1,6 +1,6 @@
 # Dishh
 
-React + Vite rebuild of the `dishh.html` prototype into a deployable single-page app.
+React + Vite rebuild of the `dishh.html` prototype.
 
 ## Supabase setup
 
